@@ -1,6 +1,6 @@
 # API Automation Homework
 
-Repository link: PENDING_TO_ADD_GITHUB_LINK
+Repository link: https://github.com/Jugodelulo03/testing-framework.git
 
 ## Description
 
